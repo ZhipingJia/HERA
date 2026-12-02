@@ -1,0 +1,228 @@
+{
+  "schema": "hera.vgg16.inputs.v1",
+  "noise_std_codes": 12,
+  "rows_per_array": 576,
+  "pes_per_tile": 8,
+  "banks_per_pe": 32,
+  "blocks": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6
+    ],
+    [
+      7,
+      8,
+      9
+    ],
+    [
+      10,
+      11,
+      12
+    ],
+    [
+      13,
+      14,
+      15
+    ]
+  ],
+  "layers": [
+    {
+      "name": "B1_C1",
+      "rows": 27,
+      "columns": 64,
+      "u": 1024,
+      "tile": 0
+    },
+    {
+      "name": "B1_C2",
+      "rows": 576,
+      "columns": 64,
+      "u": 1024,
+      "tile": 1
+    },
+    {
+      "name": "B2_C1",
+      "rows": 576,
+      "columns": 128,
+      "u": 256,
+      "tile": 0
+    },
+    {
+      "name": "B2_C2",
+      "rows": 1152,
+      "columns": 128,
+      "u": 256,
+      "tile": 1
+    },
+    {
+      "name": "B3_C1",
+      "rows": 1152,
+      "columns": 256,
+      "u": 64,
+      "tile": 0
+    },
+    {
+      "name": "B3_C2",
+      "rows": 2304,
+      "columns": 256,
+      "u": 64,
+      "tile": 1
+    },
+    {
+      "name": "B3_C3",
+      "rows": 2304,
+      "columns": 256,
+      "u": 64,
+      "tile": 2
+    },
+    {
+      "name": "B4_C1",
+      "rows": 2304,
+      "columns": 512,
+      "u": 16,
+      "tile": 3
+    },
+    {
+      "name": "B4_C2",
+      "rows": 4608,
+      "columns": 512,
+      "u": 16,
+      "tile": 4
+    },
+    {
+      "name": "B4_C3",
+      "rows": 4608,
+      "columns": 512,
+      "u": 16,
+      "tile": 5
+    },
+    {
+      "name": "B5_C1",
+      "rows": 4608,
+      "columns": 512,
+      "u": 4,
+      "tile": 0
+    },
+    {
+      "name": "B5_C2",
+      "rows": 4608,
+      "columns": 512,
+      "u": 4,
+      "tile": 1
+    },
+    {
+      "name": "B5_C3",
+      "rows": 4608,
+      "columns": 512,
+      "u": 4,
+      "tile": 2
+    },
+    {
+      "name": "FC1",
+      "rows": 512,
+      "columns": 512,
+      "u": 1,
+      "tile": 3
+    },
+    {
+      "name": "FC2",
+      "rows": 512,
+      "columns": 512,
+      "u": 1,
+      "tile": 4
+    },
+    {
+      "name": "FC3",
+      "rows": 512,
+      "columns": 100,
+      "u": 1,
+      "tile": 5
+    }
+  ],
+  "groups": [
+    {
+      "id": "G1",
+      "layer_indices": [
+        0
+      ],
+      "kl_mean": 1.8501246372858684,
+      "accuracy_drop_mean": 28.580729166666668
+    },
+    {
+      "id": "G2",
+      "layer_indices": [
+        1
+      ],
+      "kl_mean": 3.4670213063557944,
+      "accuracy_drop_mean": 45.01953125
+    },
+    {
+      "id": "G3",
+      "layer_indices": [
+        2,
+        3
+      ],
+      "kl_mean": 0.8041857481002808,
+      "accuracy_drop_mean": 14.973958333333334
+    },
+    {
+      "id": "G4",
+      "layer_indices": [
+        4,
+        5,
+        6
+      ],
+      "kl_mean": 0.24418372909228006,
+      "accuracy_drop_mean": 3.0598958333333335
+    },
+    {
+      "id": "G5",
+      "layer_indices": [
+        7,
+        8,
+        9
+      ],
+      "kl_mean": 0.11798373361428578,
+      "accuracy_drop_mean": 2.7018229166666665
+    },
+    {
+      "id": "G6",
+      "layer_indices": [
+        10,
+        11,
+        12
+      ],
+      "kl_mean": 0.3384754955768585,
+      "accuracy_drop_mean": 5.989583333333333
+    },
+    {
+      "id": "G7",
+      "layer_indices": [
+        13,
+        14
+      ],
+      "kl_mean": 0.004207283336048325,
+      "accuracy_drop_mean": 0.3580729166666667
+    },
+    {
+      "id": "G8",
+      "layer_indices": [
+        15
+      ],
+      "kl_mean": 0.1073507269223531,
+      "accuracy_drop_mean": 2.3111979166666665
+    }
+  ],
+  "reference_assignment": "all_DCNM",
+  "digital_capacity_constraint": null,
+  "risk_measurement": "Three-seed mean KL from group-wise output-code noise measurements at fixed input dimensions."
+}

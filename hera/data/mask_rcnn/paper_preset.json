@@ -1,0 +1,608 @@
+{
+  "schema": "hera.mask_rcnn.inputs.v1",
+  "noise_std_codes": 12,
+  "operators": [
+    {
+      "id": "O000",
+      "name": "backbone.body.conv1",
+      "weights": 9408,
+      "serial_events": 1,
+      "active_events": 8,
+      "allocated_cells": 9408
+    },
+    {
+      "id": "O001",
+      "name": "backbone.body.layer1.0.conv1",
+      "weights": 36864,
+      "serial_events": 1,
+      "active_events": 8,
+      "allocated_cells": 36864
+    },
+    {
+      "id": "O002",
+      "name": "backbone.body.layer1.0.conv2",
+      "weights": 36864,
+      "serial_events": 1,
+      "active_events": 8,
+      "allocated_cells": 36864
+    },
+    {
+      "id": "O003",
+      "name": "backbone.body.layer1.1.conv1",
+      "weights": 36864,
+      "serial_events": 1,
+      "active_events": 8,
+      "allocated_cells": 36864
+    },
+    {
+      "id": "O004",
+      "name": "backbone.body.layer1.1.conv2",
+      "weights": 36864,
+      "serial_events": 1,
+      "active_events": 8,
+      "allocated_cells": 36864
+    },
+    {
+      "id": "O005",
+      "name": "backbone.body.layer2.0.conv1",
+      "weights": 73728,
+      "serial_events": 1,
+      "active_events": 8,
+      "allocated_cells": 73728
+    },
+    {
+      "id": "O006",
+      "name": "backbone.body.layer2.0.conv2",
+      "weights": 147456,
+      "serial_events": 2,
+      "active_events": 16,
+      "allocated_cells": 147456
+    },
+    {
+      "id": "O007",
+      "name": "backbone.body.layer2.0.downsample.0",
+      "weights": 8192,
+      "serial_events": 1,
+      "active_events": 8,
+      "allocated_cells": 8192
+    },
+    {
+      "id": "O008",
+      "name": "backbone.body.layer2.1.conv1",
+      "weights": 147456,
+      "serial_events": 2,
+      "active_events": 16,
+      "allocated_cells": 147456
+    },
+    {
+      "id": "O009",
+      "name": "backbone.body.layer2.1.conv2",
+      "weights": 147456,
+      "serial_events": 2,
+      "active_events": 16,
+      "allocated_cells": 147456
+    },
+    {
+      "id": "O010",
+      "name": "backbone.body.layer3.0.conv1",
+      "weights": 294912,
+      "serial_events": 4,
+      "active_events": 32,
+      "allocated_cells": 294912
+    },
+    {
+      "id": "O011",
+      "name": "backbone.body.layer3.0.conv2",
+      "weights": 589824,
+      "serial_events": 8,
+      "active_events": 64,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O012",
+      "name": "backbone.body.layer3.0.downsample.0",
+      "weights": 32768,
+      "serial_events": 2,
+      "active_events": 16,
+      "allocated_cells": 32768
+    },
+    {
+      "id": "O013",
+      "name": "backbone.body.layer3.1.conv1",
+      "weights": 589824,
+      "serial_events": 8,
+      "active_events": 64,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O014",
+      "name": "backbone.body.layer3.1.conv2",
+      "weights": 589824,
+      "serial_events": 8,
+      "active_events": 64,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O015",
+      "name": "backbone.body.layer4.0.conv1",
+      "weights": 1179648,
+      "serial_events": 12,
+      "active_events": 96,
+      "allocated_cells": 1179648
+    },
+    {
+      "id": "O016",
+      "name": "backbone.body.layer4.0.conv2",
+      "weights": 2359296,
+      "serial_events": 16,
+      "active_events": 192,
+      "allocated_cells": 2359296
+    },
+    {
+      "id": "O017",
+      "name": "backbone.body.layer4.0.downsample.0",
+      "weights": 131072,
+      "serial_events": 4,
+      "active_events": 32,
+      "allocated_cells": 131072
+    },
+    {
+      "id": "O018",
+      "name": "backbone.body.layer4.1.conv1",
+      "weights": 2359296,
+      "serial_events": 24,
+      "active_events": 192,
+      "allocated_cells": 2359296
+    },
+    {
+      "id": "O019",
+      "name": "backbone.body.layer4.1.conv2",
+      "weights": 2359296,
+      "serial_events": 16,
+      "active_events": 192,
+      "allocated_cells": 2359296
+    },
+    {
+      "id": "O020",
+      "name": "backbone.fpn.inner_blocks.0.0",
+      "weights": 16384,
+      "serial_events": 2,
+      "active_events": 16,
+      "allocated_cells": 16384
+    },
+    {
+      "id": "O021",
+      "name": "backbone.fpn.inner_blocks.1.0",
+      "weights": 32768,
+      "serial_events": 2,
+      "active_events": 16,
+      "allocated_cells": 32768
+    },
+    {
+      "id": "O022",
+      "name": "backbone.fpn.inner_blocks.2.0",
+      "weights": 65536,
+      "serial_events": 2,
+      "active_events": 16,
+      "allocated_cells": 65536
+    },
+    {
+      "id": "O023",
+      "name": "backbone.fpn.inner_blocks.3.0",
+      "weights": 131072,
+      "serial_events": 2,
+      "active_events": 16,
+      "allocated_cells": 131072
+    },
+    {
+      "id": "O024",
+      "name": "backbone.fpn.layer_blocks.0.0",
+      "weights": 589824,
+      "serial_events": 8,
+      "active_events": 64,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O025",
+      "name": "backbone.fpn.layer_blocks.1.0",
+      "weights": 589824,
+      "serial_events": 8,
+      "active_events": 64,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O026",
+      "name": "backbone.fpn.layer_blocks.2.0",
+      "weights": 589824,
+      "serial_events": 8,
+      "active_events": 64,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O027",
+      "name": "backbone.fpn.layer_blocks.3.0",
+      "weights": 589824,
+      "serial_events": 8,
+      "active_events": 64,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O028",
+      "name": "rpn.head.conv.0.0",
+      "weights": 589824,
+      "serial_events": 8,
+      "active_events": 64,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O029",
+      "name": "rpn.head.cls_logits",
+      "weights": 768,
+      "serial_events": 1,
+      "active_events": 3,
+      "allocated_cells": 16384
+    },
+    {
+      "id": "O030",
+      "name": "rpn.head.bbox_pred",
+      "weights": 3072,
+      "serial_events": 1,
+      "active_events": 6,
+      "allocated_cells": 16384
+    },
+    {
+      "id": "O031",
+      "name": "roi_heads.box_head.fc6",
+      "weights": 12845056,
+      "serial_events": 35,
+      "active_events": 880,
+      "allocated_cells": 12845056
+    },
+    {
+      "id": "O032",
+      "name": "roi_heads.box_head.fc7",
+      "weights": 1048576,
+      "serial_events": 8,
+      "active_events": 80,
+      "allocated_cells": 1048576
+    },
+    {
+      "id": "O033",
+      "name": "roi_heads.box_predictor.cls_score",
+      "weights": 93184,
+      "serial_events": 2,
+      "active_events": 16,
+      "allocated_cells": 131072
+    },
+    {
+      "id": "O034",
+      "name": "roi_heads.box_predictor.bbox_pred",
+      "weights": 372736,
+      "serial_events": 4,
+      "active_events": 32,
+      "allocated_cells": 393216
+    },
+    {
+      "id": "O035",
+      "name": "roi_heads.mask_head.0.0",
+      "weights": 589824,
+      "serial_events": 4,
+      "active_events": 32,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O036",
+      "name": "roi_heads.mask_head.1.0",
+      "weights": 589824,
+      "serial_events": 4,
+      "active_events": 32,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O037",
+      "name": "roi_heads.mask_head.2.0",
+      "weights": 589824,
+      "serial_events": 4,
+      "active_events": 32,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O038",
+      "name": "roi_heads.mask_head.3.0",
+      "weights": 589824,
+      "serial_events": 4,
+      "active_events": 32,
+      "allocated_cells": 589824
+    },
+    {
+      "id": "O039",
+      "name": "roi_heads.mask_predictor.conv5_mask",
+      "weights": 262144,
+      "serial_events": 6,
+      "active_events": 48,
+      "allocated_cells": 262144
+    },
+    {
+      "id": "O040",
+      "name": "roi_heads.mask_predictor.mask_fcn_logits",
+      "weights": 23296,
+      "serial_events": 2,
+      "active_events": 15,
+      "allocated_cells": 32768
+    }
+  ],
+  "groups": [
+    {
+      "id": "O000",
+      "operators": [
+        "O000"
+      ],
+      "kappa": 3.053755927140651e-05,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 4704
+    },
+    {
+      "id": "O020",
+      "operators": [
+        "O020"
+      ],
+      "kappa": 2.0000045974710653e-07,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 8192
+    },
+    {
+      "id": "O021",
+      "operators": [
+        "O021"
+      ],
+      "kappa": 1.9736466903226516e-06,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 16384
+    },
+    {
+      "id": "O022",
+      "operators": [
+        "O022"
+      ],
+      "kappa": 1.1488172359396465e-05,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 32768
+    },
+    {
+      "id": "O023",
+      "operators": [
+        "O023"
+      ],
+      "kappa": 0.00018475391998380524,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 65536
+    },
+    {
+      "id": "O024",
+      "operators": [
+        "O024"
+      ],
+      "kappa": 1.3171655311433e-06,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 294912
+    },
+    {
+      "id": "O025",
+      "operators": [
+        "O025"
+      ],
+      "kappa": 5.030428811329523e-07,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 294912
+    },
+    {
+      "id": "O026",
+      "operators": [
+        "O026"
+      ],
+      "kappa": 1.4491398824182147e-06,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 294912
+    },
+    {
+      "id": "O027",
+      "operators": [
+        "O027"
+      ],
+      "kappa": 3.6351236916109435e-06,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 294912
+    },
+    {
+      "id": "O028",
+      "operators": [
+        "O028"
+      ],
+      "kappa": 1.570596865866813e-07,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 294912
+    },
+    {
+      "id": "O029",
+      "operators": [
+        "O029"
+      ],
+      "kappa": 9.504447347042147e-07,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 384
+    },
+    {
+      "id": "O030",
+      "operators": [
+        "O030"
+      ],
+      "kappa": 2.274256847525165e-07,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 1536
+    },
+    {
+      "id": "O033",
+      "operators": [
+        "O033"
+      ],
+      "kappa": 0.0005286163890586709,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 46592
+    },
+    {
+      "id": "O034",
+      "operators": [
+        "O034"
+      ],
+      "kappa": 6.536547945631132e-05,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 186368
+    },
+    {
+      "id": "O039",
+      "operators": [
+        "O039"
+      ],
+      "kappa": 0.00012371477885123614,
+      "paper_residency": "CROSS_TIER",
+      "packed_bytes": 131072
+    },
+    {
+      "id": "O040",
+      "operators": [
+        "O040"
+      ],
+      "kappa": 0.00011672160220066827,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 11648
+    },
+    {
+      "id": "G_res1_1",
+      "operators": [
+        "O003",
+        "O004"
+      ],
+      "kappa": 1.7734884617196715e-05,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 36864
+    },
+    {
+      "id": "G_res3_1",
+      "operators": [
+        "O013",
+        "O014"
+      ],
+      "kappa": 0.00016183146297209618,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 589824
+    },
+    {
+      "id": "G_mask_four_conv",
+      "operators": [
+        "O035",
+        "O036",
+        "O037",
+        "O038"
+      ],
+      "kappa": 0.00020901603593153137,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 1179648
+    },
+    {
+      "id": "G_res2_0",
+      "operators": [
+        "O005",
+        "O006",
+        "O007"
+      ],
+      "kappa": 3.7624737519426563e-05,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 114688
+    },
+    {
+      "id": "G_res4_0",
+      "operators": [
+        "O015",
+        "O016",
+        "O017"
+      ],
+      "kappa": 0.0005007034832464128,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 1835008
+    },
+    {
+      "id": "G_res2_1",
+      "operators": [
+        "O008",
+        "O009"
+      ],
+      "kappa": 3.603804110755555e-05,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 147456
+    },
+    {
+      "id": "G_res4_1",
+      "operators": [
+        "O018",
+        "O019"
+      ],
+      "kappa": 0.0004191261515101136,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 2359296
+    },
+    {
+      "id": "G_res1_0",
+      "operators": [
+        "O001",
+        "O002"
+      ],
+      "kappa": 6.411013680150718e-05,
+      "paper_residency": "D_ONLY",
+      "packed_bytes": 36864
+    },
+    {
+      "id": "G_res3_0",
+      "operators": [
+        "O010",
+        "O011",
+        "O012"
+      ],
+      "kappa": 0.00014512329861474137,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 458752
+    },
+    {
+      "id": "G_box_fc",
+      "operators": [
+        "O031",
+        "O032"
+      ],
+      "kappa": 0.00010600506881402808,
+      "paper_residency": "A_ONLY",
+      "packed_bytes": 6946816
+    }
+  ],
+  "threshold": 0.03654925373710431,
+  "epsilon_scale": 1.0,
+  "calibration_images": 128,
+  "validation_images": 5000,
+  "roi_limit": 100,
+  "u_per_roi_deconvolution": 196,
+  "u_per_roi_logits": 784,
+  "mask_conv_group": "G_mask_four_conv",
+  "mask_conv_pipeline_operators": [
+    "O035",
+    "O036",
+    "O037",
+    "O038"
+  ],
+  "mapping_mode": "paper_preset",
+  "threshold_mode": "paper_preset",
+  "capacity": {
+    "dcnm_total_bytes": 2000000,
+    "reserved_bias_scale_bytes": 45376,
+    "reserved_control_route_bytes": 5824,
+    "acim_total_cells": 33030144
+  },
+  "reference_cost_scope": "Matrix computation and weight reads on recorded operator calls, with complete-RoI pipelining across four mask convolutions; excludes GPC, RoIAlign/NMS, activation transport and interconnect."
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "hera.privatelora.inputs.v1",
+  "noise_std_codes": 12,
+  "reference_group_indices": [
+    2,
+    8,
+    14,
+    17,
+    50,
+    53,
+    56,
+    59,
+    65,
+    71
+  ],
+  "capacity": {
+    "capacity_bytes": 2097152,
+    "tokenizer_reserved_bytes": 655360,
+    "metadata_reserved_bytes": 4096,
+    "head_bytes": 64000,
+    "packed_mobile_bytes": 131072,
+    "analog_available_cells": 29360128
+  },
+  "threshold": {
+    "selection": "paper_route_count_preset",
+    "decode_digital_count": 1,
+    "prefill_min_U_digital_count": 7,
+    "prefill_max_U_digital_count": 9,
+    "method": "Midpoint of the feasible common-threshold interval."
+  },
+  "checkpoint_sha256": "c5dadcdcbaaf0259de4117e4906ceeb8ac14472e1225e438592d712533685d70",
+  "workload_scope": "96 PrivateLoRA mobile groups and Head B; fixed recorded request lengths; excludes cloud/base-model computation and communication.",
+  "calibration_reference_count": 48,
+  "affinity_train_count": 30,
+  "request_count": 1319,
+  "u_domain": [
+    1,
+    2048
+  ]
+}

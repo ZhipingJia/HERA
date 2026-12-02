@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hera-reproduction"
+version = "0.1.0"
+description = "HERA hardware model, affinity mapping and dynamic scheduling"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2"]
+
+[tool.setuptools.packages.find]
+include = ["hera*"]
+
+[tool.setuptools.package-data]
+hera = ["data/**/*.json", "data/**/*.csv", "data/**/*.gz"]
